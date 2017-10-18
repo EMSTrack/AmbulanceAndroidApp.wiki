@@ -22,7 +22,7 @@
 4. Publish selected `id` (integer) to `user/@username/ambulance`.
 
 ## Location update
-1. Publish location (json) to `user/@username/location'. Format is:
+1. Publish location (json) to `user/@username/location`. Format is:
    ```
    [
       {
@@ -37,10 +37,10 @@
    ```
 
 ## Status update
-1. Publish status to `user/@username/status'. Format is string. Choices are:
+1. Publish status to `user/@username/status`. Format is string. Choices are:
    * In Service
    * Available
    * Out of service
 
 ## Logout
-1. Publish `-1` to `user/@username/ambulance'
+1. Publish `-1` to `user/@username/ambulance`
