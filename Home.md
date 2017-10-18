@@ -37,10 +37,10 @@
    ```
 
 ## Status update
-1. Publish status to `user/@username/status`. Format is string. Choices are:
+1. Publish status (string) to `user/@username/status`. Choices are:
    * In Service
    * Available
    * Out of service
 
 ## Logout
-1. Publish `-1` to `user/@username/ambulance`
+1. Publish `-1` (integer) to `user/@username/ambulance`
