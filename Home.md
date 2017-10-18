@@ -6,6 +6,19 @@
 1. Login in the app with `username`
 2. Connect to MQTT; in the following `@username` stands for the user username.
 3. Subscribe to `user/@username/ambulances` to retrieve the available ambulances as json. Format is
+
+[
+{
+"id":1,
+"license_plate":"ABC-123"
+},
+{
+"id":2,
+"license_plate":"CBA-321"
+}
+]
+
+
 4. Publish `ambulance_id` to `user/@username/ambulance`
 
 ## Location update
