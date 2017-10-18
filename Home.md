@@ -1,6 +1,6 @@
 # Ambulance Android App
 
-## MQTT
+## MQTT Protocol
 
 ### Login
 1. Login in the app with `username`
