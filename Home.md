@@ -24,16 +24,13 @@
 ## Location update
 1. Publish location (json) to `user/@username/location`. Format is:
    ```
-   [
-      {
-        "id":1,
-        "license_plate":"ABC-123"
-      },
-      {
-        "id":2,
-        "license_plate":"CBA-321"
-      }
-   ]
+   {
+	"location": {
+		"latitude": "53.245354", 
+		"longitude": "-127.27435"
+	}, 
+	"orientation": 2.0
+   }
    ```
 
 ## Status update
