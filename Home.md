@@ -29,7 +29,7 @@
 		"latitude": "53.245354", 
 		"longitude": "-127.27435"
 	}, 
-	"orientation": 2.0
+        "timestamp": "2018-10-25 14:30:59"
    }
    ```
 
