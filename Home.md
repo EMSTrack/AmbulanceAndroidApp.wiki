@@ -25,11 +25,11 @@
 1. Publish location (json) to `user/@username/location`. Format is:
    ```
    {
-	"location": {
-		"latitude": "53.245354", 
-		"longitude": "-127.27435"
-	}, 
-        "timestamp": "2018-10-25 14:30:59"
+      "location": {
+         "latitude": "53.245354", 
+         "longitude": "-127.27435"
+      }, 
+      "timestamp": "2018-10-25 14:30:59"
    }
    ```
 
