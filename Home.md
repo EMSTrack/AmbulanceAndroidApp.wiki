@@ -34,7 +34,7 @@
    ```
 
 ## Status update
-1. Publish status (string) to `ambulance/@ambulance_id/status`. Choices are:
+1. Publish status (string) to `user/@ambulance_id/status`. Choices are:
    * In Service
    * Available
    * Out of service
